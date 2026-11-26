@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-PT" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leandro Luiz de Oliveira — Full Stack Developer | Web | AI Integration</title>
+  <meta name="description" content="Leandro Luiz de Oliveira — Full Stack Developer em Leiria, Portugal. Desenvolvimento de aplicações web com JavaScript, Python e Node.js, automação e integração de Inteligência Artificial." />
+  <meta name="author" content="Leandro Luiz de Oliveira" />
+  <meta name="keywords" content="Full Stack Developer, Web Developer, AI Integration, JavaScript, TypeScript, Python, LangChain, RAG, Node.js, Leiria, Portugal, desenvolvedor, portfólio" />
+  <meta name="theme-color" content="#0a0a0c" />
+  <meta name="robots" content="index, follow" />
+  <!-- Depois de publicar, substitua pelo domínio final: -->
+  <!-- <link rel="canonical" href="https://SEU-DOMINIO/" /> -->
+
+  <!-- Open Graph / redes sociais -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Leandro Luiz de Oliveira — Full Stack Developer" />
+  <meta property="og:description" content="Transformo ideias em soluções digitais inteligentes. Aplicações web, JavaScript, Python, Node.js e integração de IA." />
+  <meta property="og:image" content="assets/img/leandro.jpg" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Evita "flash" de tema/idioma errado antes do JS principal carregar -->
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var t = localStorage.getItem('lo-theme'); if (t) document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem('lo-lang'); if (l === 'en') document.documentElement.lang = 'en';
+    } catch (e) {}
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Leandro Luiz de Oliveira",
+    "jobTitle": "Full Stack Developer",
+    "email": "mailto:fesp.oliveira@gmail.com",
+    "telephone": "+351934720498",
+    "address": { "@type": "PostalAddress", "addressLocality": "Leiria", "addressCountry": "PT" },
+    "knowsAbout": ["HTML5", "CSS3", "JavaScript", "TypeScript", "Python", "Node.js", "LangChain", "RAG", "Web Development", "AI Integration", "Automation"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Saltar para o conteúdo</a>
+
+  <!-- Decoração de fundo -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__grid"></div>
+    <div class="bg__circle bg__circle--1"></div>
+    <div class="bg__circle bg__circle--2"></div>
+    <div class="bg__glow"></div>
+  </div>
+
+  <!-- ============ NAVEGAÇÃO ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a href="#top" class="nav__brand" aria-label="Leandro Luiz de Oliveira — início">
+        <span>Leandro</span><span>Oliveira</span>
+      </a>
+
+      <nav class="nav__menu" id="nav-menu" aria-label="Principal">
+        <a href="#sobre" data-i18n="nav.about">Sobre</a>
+        <a href="#competencias" data-i18n="nav.skills">Competências</a>
+        <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a href="#ia" data-i18n="nav.ai">IA</a>
+        <a href="#formacao" data-i18n="nav.education">Formação</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="nav__tools">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang__btn" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn theme-toggle" aria-label="Alternar tema" data-i18n-attr="aria-label:theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5a8.5 8.5 0 1 0 10.8 10.8Z"/></svg>
+        </button>
+        <button type="button" class="icon-btn nav__burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu" data-i18n-attr="aria-label:menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero__meta reveal">
+        <p class="status"><span class="status__dot" aria-hidden="true"></span><span data-i18n="hero.status">Disponível para oportunidades</span></p>
+      </div>
+
+      <h1 id="hero-title" class="hero__title">
+        <span class="hero__name reveal">Leandro Luiz de Oliveira</span>
+        <span class="hero__big hero__big--1 reveal">Full Stack</span>
+        <span class="hero__row reveal">
+          <span class="hero__roles">Web Developer <i>/</i> AI Integration</span>
+          <span class="hero__big hero__big--2">Developer</span>
+        </span>
+      </h1>
+
+      <div class="hero__body">
+        <div class="hero__copy reveal">
+          <p class="hero__lead" data-i18n-html="hero.lead"><em>Transformo ideias</em> em soluções digitais inteligentes.</p>
+          <p class="hero__text" data-i18n="hero.text">Desenvolvimento de aplicações web, sistemas e soluções inteligentes utilizando tecnologias modernas de programação e integração de Inteligência Artificial.</p>
+          <p class="hero__loc">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+            Leiria, Portugal
+          </p>
+
+          <div class="hero__ctas">
+            <a href="#projetos" class="pill pill--solid">
+              <span data-i18n="cta.projects">Explorar projetos</span>
+              <span class="pill__arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#contacto" class="pill"><span data-i18n="cta.contact">Entrar em contacto</span></a>
+          </div>
+
+          <ul class="socials" data-socials aria-label="Redes profissionais"></ul>
+        </div>
+
+        <figure class="hero__photo reveal">
+          <div class="photo-frame">
+            <picture>
+              <source srcset="assets/img/leandro.webp" type="image/webp" />
+              <img src="assets/img/leandro.jpg" width="720" height="900" alt="Fotografia de Leandro Luiz de Oliveira" data-i18n-attr="alt:photo.alt" fetchpriority="high" />
+            </picture>
+          </div>
+          <div class="code-card" aria-hidden="true">
+            <div class="code-card__bar"><i></i><i></i><i></i><span>leandro.js</span></div>
+<pre><code><span class="k">const</span> <span class="v">leandro</span> = {
+  role: <span class="s">'Full Stack Developer'</span>,
+  stack: [<span class="s">'TypeScript'</span>, <span class="s">'Python'</span>, <span class="s">'Node.js'</span>],
+  focus: <span class="s">'AI Integration'</span>,
+  based: <span class="s">'Leiria, PT'</span>
+};<span class="caret"></span></code></pre>
+          </div>
+        </figure>
+      </div>
+
+      <a href="#sobre" class="scroll-cue" aria-label="Descer para Sobre mim" data-i18n-attr="aria-label:scroll">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>HTML5</span><b>/</b><span>CSS3</span><b>/</b><span>JavaScript</span><b>/</b><span>TypeScript</span><b>/</b><span>Python</span><b>/</b><span>Node.js</span><b>/</b><span>AI Integration</span><b>/</b><span>LangChain</span><b>/</b><span>RAG</span><b>/</b><span>Automation</span><b>/</b><span>WhatsApp</span><b>/</b>
+        <span>HTML5</span><b>/</b><span>CSS3</span><b>/</b><span>JavaScript</span><b>/</b><span>TypeScript</span><b>/</b><span>Python</span><b>/</b><span>Node.js</span><b>/</b><span>AI Integration</span><b>/</b><span>LangChain</span><b>/</b><span>RAG</span><b>/</b><span>Automation</span><b>/</b><span>WhatsApp</span><b>/</b>
+      </div>
+    </div>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section container" id="sobre" aria-labelledby="about-title">
+      <div class="split">
+        <p class="label reveal">… /<span data-i18n="about.label">sobre mim</span> …</p>
+        <div class="split__main">
+          <h2 id="about-title" class="about__intro reveal" data-i18n-html="about.title">Olá! Sou o Leandro, <em>desenvolvedor de software</em> focado em aplicações web, automação e <em>Inteligência Artificial aplicada</em>.</h2>
+          <div class="about__text reveal">
+            <p data-i18n="about.p1">Tenho formação em Python e em Desenvolvimento Full Stack, e experiência prática na criação de websites com HTML, CSS e JavaScript. Desenvolvi também um agente de atendimento automatizado para WhatsApp com Node.js e Inteligência Artificial — um projeto que junta back-end, automação e IA numa solução funcional.</p>
+            <p data-i18n="about.p2">Gosto de pegar numa ideia, estruturá-la com lógica e transformá-la numa aplicação que funciona. O meu foco está em aplicações web, sistemas e soluções digitais que combinam programação, automação e Inteligência Artificial para tornar processos mais inteligentes e eficientes.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="rows reveal" role="list" aria-label="Áreas de atuação" data-i18n-attr="aria-label:about.areasLabel">
+        <div class="row" role="listitem"><span class="row__n">01</span><span class="row__t" data-i18n="about.a1">Desenvolvimento de websites</span><span class="row__s">HTML5 · CSS3 · JavaScript · TypeScript</span></div>
+        <div class="row" role="listitem"><span class="row__n">02</span><span class="row__t" data-i18n="about.a2">Back-end e aplicações</span><span class="row__s">Node.js · Python</span></div>
+        <div class="row" role="listitem"><span class="row__n">03</span><span class="row__t" data-i18n="about.a3">Automação de processos</span><span class="row__s">JavaScript · Python · Node.js</span></div>
+        <div class="row" role="listitem"><span class="row__n">04</span><span class="row__t" data-i18n="about.a4">Agentes inteligentes e integração de IA</span><span class="row__s">Node.js · LangChain · RAG</span></div>
+        <div class="row" role="listitem"><span class="row__n">05</span><span class="row__t" data-i18n="about.a5">Integração de sistemas e serviços</span><span class="row__s">APIs · Web</span></div>
+      </div>
+    </section>
+
+    <!-- ============ COMPETÊNCIAS ============ -->
+    <section class="section container" id="competencias" aria-labelledby="skills-title">
+      <div class="section__head">
+        <p class="label reveal">… /<span data-i18n="skills.label">competências</span> …</p>
+        <h2 id="skills-title" class="display reveal" data-i18n="skills.title">Stack</h2>
+      </div>
+
+      <div class="skills">
+        <article class="skill skill--inverse reveal">
+          <div class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></div>
+          <h3>Front-end</h3>
+          <p class="skill__list">HTML5 <i>/</i> CSS3 <i>/</i> JavaScript <i>/</i> TypeScript</p>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="6" rx="1.5"/><rect x="4" y="14" width="16" height="6" rx="1.5"/><path d="M8 7h.01M8 17h.01"/></svg></div>
+          <h3>Back-end</h3>
+          <p class="skill__list">Python <i>/</i> Node.js</p>
+        </article>
+
+        <article class="skill skill--wide reveal">
+          <div class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="7" y="7" width="10" height="10" rx="2.5"/><path d="M10.5 10.5h3v3h-3z"/></svg></div>
+          <h3 data-i18n="skills.ai">Inteligência Artificial</h3>
+          <ul class="skill__bullets">
+            <li data-i18n="skills.ai1">Integração de Inteligência Artificial em aplicações</li>
+            <li data-i18n="skills.ai2">Desenvolvimento de agente de atendimento automatizado com IA</li>
+            <li data-i18n="skills.ai3">Aplicação de IA em soluções de comunicação automatizada</li>
+          </ul>
+        </article>
+
+        <article class="skill skill--wide reveal">
+          <div class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.2 7.3 10.8 16M15.8 7.3 13.2 16M8.5 6h7"/></svg></div>
+          <h3 data-i18n="skills.sol">Desenvolvimento de soluções</h3>
+          <ul class="skill__bullets">
+            <li data-i18n="skills.sol1">Desenvolvimento de websites</li>
+            <li data-i18n="skills.sol2">Desenvolvimento de aplicações web</li>
+            <li data-i18n="skills.sol3">Automação de processos</li>
+            <li data-i18n="skills.sol4">Integração de sistemas</li>
+          </ul>
+        </article>
+        <article class="skill skill--full reveal">
+          <div class="skill__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+          <h3 data-i18n="skills.rag">RAG &amp; LLMs</h3>
+          <p class="skill__list skill__list--gap">LangChain</p>
+          <ul class="skill__bullets skill__bullets--cols">
+            <li data-i18n="skills.rag1">Arquitetura RAG (Retrieval-Augmented Generation)</li>
+            <li data-i18n="skills.rag2">Embeddings e busca semântica / híbrida</li>
+            <li data-i18n="skills.rag3">Processamento de PDF e chunking com metadados</li>
+            <li data-i18n="skills.rag4">Bases de dados vetoriais</li>
+            <li data-i18n="skills.rag5">Engenharia de prompt para respostas com fontes e sem alucinações</li>
+            <li data-i18n="skills.rag6">Interfaces de chat com respostas em Markdown</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section class="section container" id="projetos" aria-labelledby="projects-title">
+      <div class="section__head section__head--end">
+        <p class="label reveal">… /<span data-i18n="projects.label">projetos</span> …</p>
+        <h2 id="projects-title" class="display reveal" data-i18n="projects.title">Projetos</h2>
+      </div>
+
+      <!-- Os cartões são gerados a partir de js/projects.js -->
+      <div class="projects" data-projects></div>
+    </section>
+
+    <!-- ============ IA & AUTOMAÇÃO ============ -->
+    <section class="section container" id="ia" aria-labelledby="ai-title">
+      <div class="ai">
+        <div class="ai__copy">
+          <p class="label reveal">… /<span data-i18n="ai.label">ia &amp; automação</span> …</p>
+          <h2 id="ai-title" class="ai__title reveal" data-i18n-html="ai.title">Programação <em>+</em> Inteligência Artificial</h2>
+          <p class="reveal" data-i18n="ai.p1">A Inteligência Artificial faz parte das soluções que desenvolvo. Combino programação tradicional — lógica, back-end e integração de serviços — com recursos de IA para criar aplicações que comunicam, automatizam tarefas e respondem de forma inteligente.</p>
+          <p class="reveal" data-i18n="ai.p2">Exemplos concretos: o agente de atendimento automatizado para WhatsApp, uma aplicação em Node.js que liga um canal de comunicação real a um motor de IA, e um assistente de conhecimento com RAG, que responde a perguntas sobre documentos PDF citando sempre a fonte.</p>
+
+          <ul class="ai__tags reveal">
+            <li data-i18n="ai.t1">Agentes inteligentes</li>
+            <li data-i18n="ai.t2">Automação</li>
+            <li data-i18n="ai.t3">Integração de sistemas</li>
+            <li data-i18n="ai.t4">Aplicações com IA</li>
+            <li data-i18n="ai.t5">Comunicação automatizada</li>
+            <li data-i18n="ai.t6">Soluções digitais inteligentes</li>
+            <li data-i18n="ai.t7">RAG &amp; bases de conhecimento</li>
+          </ul>
+        </div>
+
+        <div class="arch reveal" aria-label="Arquitetura do agente: canal WhatsApp, aplicação Node.js e Inteligência Artificial" data-i18n-attr="aria-label:ai.archLabel">
+          <div class="arch__layer">
+            <span class="arch__idx">01</span>
+            <div><strong data-i18n="ai.l1">Canal</strong><span>WhatsApp</span></div>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20Z"/></svg>
+          </div>
+          <div class="arch__link" aria-hidden="true"><i></i></div>
+          <div class="arch__layer arch__layer--core">
+            <span class="arch__idx">02</span>
+            <div><strong data-i18n="ai.l2">Aplicação &amp; lógica</strong><span>Node.js</span></div>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 20.5 7.3v9.4L12 21.5 3.5 16.7V7.3L12 2.5Z"/></svg>
+          </div>
+          <div class="arch__link" aria-hidden="true"><i></i></div>
+          <div class="arch__layer arch__layer--ai">
+            <span class="arch__idx">03</span>
+            <div><strong data-i18n="ai.l3">Inteligência</strong><span data-i18n="ai.l3s">Inteligência Artificial</span></div>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/></svg>
+          </div>
+          <p class="arch__caption mono" data-i18n="ai.caption">// automação + back-end + IA = comunicação inteligente</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMAÇÃO ============ -->
+    <section class="section container" id="formacao" aria-labelledby="edu-title">
+      <div class="split">
+        <p class="label reveal">… /<span data-i18n="edu.label">formação</span> …</p>
+        <div class="split__main">
+          <h2 id="edu-title" class="display display--sm reveal" data-i18n="edu.title">Formação</h2>
+        </div>
+      </div>
+      <div class="rows rows--edu reveal">
+        <!-- Para acrescentar instituição, ano ou link de certificado, edite estas linhas. -->
+        <div class="row"><span class="row__n">01</span><span class="row__t">Python</span><span class="row__s" data-i18n="edu.online">Formação online</span></div>
+        <div class="row"><span class="row__n">02</span><span class="row__t" data-i18n="edu.fs">Desenvolvimento Full Stack</span><span class="row__s" data-i18n="edu.online">Formação online</span></div>
+        <div class="row"><span class="row__n">03</span><span class="row__t" data-i18n="edu.prompt">Engenharia de Prompt</span><span class="row__s">Dev em Dobro</span></div>
+        <div class="row"><span class="row__n">04</span><span class="row__t" data-i18n="edu.ai">Inteligência Artificial</span><span class="row__s">Dev em Dobro</span></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section container contact" id="contacto" aria-labelledby="contact-title">
+      <p class="label reveal">… /<span data-i18n="contact.label">contacto</span> …</p>
+      <h2 id="contact-title" class="contact__title reveal" data-i18n-html="contact.title">Tem um projeto ou oportunidade? <em>Vamos conversar.</em></h2>
+
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <p data-i18n="contact.text">Estou disponível para conversar sobre oportunidades profissionais, desenvolvimento de aplicações, projetos web e soluções tecnológicas.</p>
+
+          <dl class="contact__list">
+            <div><dt data-i18n="contact.name">Nome</dt><dd>Leandro Luiz de Oliveira</dd></div>
+            <div><dt data-i18n="contact.loc">Localização</dt><dd>Leiria, Portugal</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:fesp.oliveira@gmail.com">fesp.oliveira@gmail.com</a></dd></div>
+            <div><dt data-i18n="contact.phone">Telefone</dt><dd><a href="tel:+351934720498">+351 934 720 498</a></dd></div>
+          </dl>
+
+          <div class="contact__ctas">
+            <a class="pill pill--solid" href="mailto:fesp.oliveira@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+              <span data-i18n="contact.email">Enviar email</span>
+            </a>
+            <a class="pill" href="https://wa.me/351934720498" target="_blank" rel="noopener" data-whatsapp>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20Z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+          <ul class="socials" data-socials="pro" aria-label="Redes profissionais"></ul>
+        </div>
+
+        <form class="form reveal" data-contact-form novalidate>
+          <div class="field">
+            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder=" " />
+            <label for="f-name" data-i18n="form.name">Nome</label>
+          </div>
+          <div class="field">
+            <input id="f-email" name="email" type="email" autocomplete="email" required placeholder=" " />
+            <label for="f-email" data-i18n="form.email">Email</label>
+          </div>
+          <div class="field">
+            <input id="f-subject" name="subject" type="text" placeholder=" " />
+            <label for="f-subject" data-i18n="form.subject">Assunto</label>
+          </div>
+          <div class="field">
+            <textarea id="f-message" name="message" rows="5" required placeholder=" "></textarea>
+            <label for="f-message" data-i18n="form.message">Mensagem</label>
+          </div>
+          <!-- campo anti-spam (fica invisível) -->
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button type="submit" class="pill pill--solid pill--block">
+            <span data-i18n="form.send">Enviar mensagem</span>
+            <span class="pill__arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span data-year>2026</span> Leandro Luiz de Oliveira</p>
+      <p class="mono">Full Stack Developer · Leiria, PT</p>
+      <a href="#top" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
